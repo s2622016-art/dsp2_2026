@@ -7,7 +7,9 @@ authors = [
     { name = "shizuru", email = "s2622016@stu.musashino-u.ac.jp" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "flet>=1.1.4",
+]
 
 [project.scripts]
 dsp2-2026 = "dsp2_2026:main"
