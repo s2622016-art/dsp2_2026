@@ -8,3 +8,5 @@ wheels/
 
 # Virtual environments
 .venv
+video/
+face_landmarker.task
